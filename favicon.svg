@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- REBIRTH mark, type free (fonts cannot be embedded in an SVG favicon and
+       no glyph outline is traced from the Adobe faces). Palette from Frank
+       Relle's brand guide: REBIRTH BLACK #1A160F, REBIRTH TAN #E3D2B8, plus the
+       gold accent #C69E4A and a ground one step darker than the black
+       (#100D09, 0.6 x #1A160F). Source of the touch icon:
+       scripts/og-card/icon.html (same geometry, full bleed). -->
+  <defs>
+    <clipPath id="tile"><rect width="32" height="32" rx="6" /></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="32" height="32" fill="#1A160F" />          <!-- REBIRTH BLACK: the sky above -->
+    <rect y="22" width="32" height="10" fill="#100D09" />   <!-- darker ground below -->
+    <rect x="4" y="21.25" width="24" height="1.5" fill="#C69E4A" /> <!-- gold: the horizon -->
+    <circle cx="16" cy="13" r="6.5" fill="#E3D2B8" />       <!-- REBIRTH TAN: the full moon -->
+  </g>
+</svg>
